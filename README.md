@@ -1,31 +1,29 @@
-# Hi, I’m Snehasish Dey 👋
+<p align="center">
+  <img src="./profile/intro.svg" width="100%" alt="Snehasish Dey · Full-stack developer working on web applications, AI and test automation" />
+</p>
 
-I’m a full-stack developer working with **React**, **Next.js**, **Node.js**, and **MongoDB**. Lately I’ve been exploring how to turn a webcam into a game controller.
+I build web apps with **React**, **Next.js**, and **Node.js**. I also work with **Python** for AI and test automation, using **Selenium** and **pytest** to check how apps behave in the browser.
 
-## 🥊 [Riftfist](https://github.com/snehasishdey333/riftfist)
+## Tech stack
 
-I built Riftfist so I could shadowbox against a virtual sparring partner. Throw a punch, step out of reach, or turn your head to look around. You can follow a timed cardio drill or spar for a minute.
+<p align="center">
+  <img width="398" src="./profile/web.svg" alt="Full-stack development — React, Next.js, TypeScript, JavaScript, Node.js, Express, MongoDB and Java" />
+  <img width="398" src="./profile/automation.svg" alt="AI, testing and cloud — Python, AI, Selenium, pytest, AWS, Docker, Git and GitHub" />
+</p>
 
-[![Riftfist in first-person view, with boxing gloves raised and a sparring partner across the cage](https://raw.githubusercontent.com/snehasishdey333/riftfist/main/image.png)](https://github.com/snehasishdey333/riftfist)
+## GitHub activity
 
-One tricky part was telling a kick from a raised knee. The game checks that the kicking foot is visible before it counts the strike, then draws just that leg.
+<p align="center">
+  <img width="319" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=snehasishdey333&amp;theme=tokyonight" alt="GitHub stats for Snehasish Dey, including stars, commits and pull requests" />
+  <img width="477" src="https://streak-stats.demolab.com/?user=snehasishdey333&amp;hide_border=true&amp;background=1A1B27&amp;ring=70A5FD&amp;fire=BF91F3&amp;currStreakLabel=70A5FD&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=38BDAE&amp;dates=A7B1CC&amp;stroke=1A1B27&amp;border_radius=6&amp;disable_animations=true" alt="Total GitHub contributions, current streak and longest streak" />
+</p>
 
-**MediaPipe** tracks movement locally in the browser, **React** handles the controls, and **Canvas** draws the fight.
+<p align="center">
+  Open to collaborating on web apps, AI tools, and test automation.
+</p>
 
-[Run Riftfist locally](https://github.com/snehasishdey333/riftfist#run-locally) · [Explore the motion tracker](https://github.com/snehasishdey333/riftfist/blob/main/src/footwork.js)
-
-## More projects
-
-| Project | What I built | Stack |
-| --- | --- | --- |
-| [Inventory dashboard](https://github.com/snehasishdey333/inventory-management) | Sales charts, popular products, and a searchable product catalog | Next.js, TypeScript |
-| [Hotel booking](https://github.com/snehasishdey333/hotel-room-booking-app-mern) | A hotel search form with dates, destination, and guest count | React, Express, MongoDB |
-| [Portfolio and blog](https://github.com/snehasishdey333/next-sanity-portfolio-framer-motion) | A portfolio with blog posts managed in Sanity | Next.js, Sanity, Framer Motion |
-
-[Browse all my repositories](https://github.com/snehasishdey333?tab=repositories)
-
-## Let’s collaborate
-
-I’m open to collaborating on React, Next.js, and MERN projects. If you have a feature idea or a question about one of my builds, open an issue in the project’s repository.
-
-![Profile views](https://komarev.com/ghpvc/?username=snehasishdey333&label=Profile%20views&color=0e75b6&style=flat)
+<p align="center">
+  <a href="https://github.com/snehasishdey333?tab=repositories">Browse repositories</a>
+  &nbsp;·&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=snehasishdey333&amp;label=Profile%20views&amp;color=5455AA&amp;style=flat" alt="Profile views" align="absmiddle" />
+</p>
