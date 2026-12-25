@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="234" viewBox="0 0 960 234" role="img" aria-labelledby="title desc">
+  <title id="title">Snehasish Dey · Full-stack developer</title>
+  <desc id="desc">Web applications, AI and test automation. Three luminous layers of code float over a circuit grid.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".25">
+      <stop stop-color="#0D1628"/><stop offset=".54" stop-color="#111C32"/><stop offset="1" stop-color="#1D1C43"/>
+    </linearGradient>
+    <linearGradient id="neon"><stop stop-color="#62E6CF"/><stop offset=".55" stop-color="#64BAFF"/><stop offset="1" stop-color="#AB8BFF"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#23787F"/><stop offset=".48" stop-color="#18365D"/><stop offset="1" stop-color="#5042A0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#4469DB" stop-opacity=".55"/><stop offset="1" stop-color="#3647B8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#83ABFF" opacity=".24"/></pattern>
+    <clipPath id="frame"><rect width="960" height="234" rx="18"/></clipPath>
+    <g id="layer" stroke="url(#neon)" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M-101 0 L-101 11 Q-101 15 -94 19 L-9 60 Q0 65 9 60 L94 19 Q101 15 101 11 L101 0Z" fill="#162340"/>
+      <path d="M-94 -7 L-9 -48 Q0 -53 9 -48 L94 -7 Q108 0 94 7 L9 48 Q0 53 -9 48 L-94 7 Q-108 0 -94 -7Z" fill="url(#glass)"/>
+      <path d="M-82 0 L0 -40 82 0 0 40Z" opacity=".36" fill="none" stroke-width="1"/>
+    </g>
+    <path id="circuit" d="M532 195h48l78 -39h48 M558 49h64l59 30 M810 109h59l66 -33h51 M824 145l83 41h85 M738 56l130 -64 M757 167l-151 75"/>
+    <style>
+      .float { animation: hover 5s ease-in-out infinite; }
+      .signal { animation: travel 6s linear infinite; }
+      .led { animation: breathe 3s ease-in-out infinite; }
+      @keyframes hover { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-7px) } }
+      @keyframes travel { from { stroke-dashoffset:145 } to { stroke-dashoffset:-145 } }
+      @keyframes breathe { 50% { opacity:.4 } }
+      @media (prefers-reduced-motion: reduce) { .float,.signal,.led { animation:none } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="234" fill="url(#base)"/>
+    <ellipse cx="766" cy="120" rx="222" ry="158" fill="url(#halo)"/>
+    <rect x="532" width="428" height="234" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#neon)" stroke-width="1.4">
+      <use xlink:href="#circuit" opacity=".35"/>
+      <use xlink:href="#circuit" class="signal" stroke-width="2.2" stroke-dasharray="12 133"/>
+    </g>
+    <g fill="#71DAD9" class="led">
+      <circle cx="558" cy="49" r="3"/><circle cx="532" cy="195" r="3"/><circle cx="907" cy="186" r="3"/><circle cx="869" cy="109" r="3"/>
+    </g>
+    <g transform="translate(762 80)">
+      <use xlink:href="#layer" y="68" opacity=".57"/>
+      <use xlink:href="#layer" y="34" opacity=".88"/>
+      <g class="float">
+        <use xlink:href="#layer"/>
+        <path d="M-23 -11 -42 0 -23 11 M23 -11 42 0 23 11 M10 -18 -10 18" fill="none" stroke="#E5FFFC" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5"/>
+      </g>
+    </g>
+    <path d="M48 56h32" stroke="#62E6CF" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="94" y="61" font-family="Menlo,Consolas,monospace" font-size="15" letter-spacing="2.4" font-weight="700" fill="#62E6CF">FULL-STACK DEVELOPER</text>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <text x="44" y="136" fill="#F5F8FF" font-size="66" font-weight="700" letter-spacing="-2.7">Snehasish Dey<tspan fill="#62E6CF">.</tspan></text>
+      <text x="48" y="183" font-size="22" fill="#C2D3E9">Web applications<tspan fill="#7985BE">&#160;&#160;·&#160;&#160;</tspan>AI<tspan fill="#7985BE">&#160;&#160;·&#160;&#160;</tspan>Test automation</text>
+    </g>
+  </g>
+</svg>
